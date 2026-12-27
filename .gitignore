@@ -9,3 +9,7 @@ __pycache__/
 build/
 dist/
 *.log
+# Automatically generated news reports
+APP_DIGEST.md
+RANKED_NEWS.md
+TOP5.txt
