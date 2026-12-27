@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "saas-radar"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = ["fastapi","uvicorn","sqlalchemy>=2","alembic","feedparser","httpx","pydantic-settings","rapidfuzz","jinja2","tzdata"]
+
+[project.optional-dependencies]
+dev = ["pytest","respx","ruff"]
+
+[project.scripts]
+radar = "radar.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
